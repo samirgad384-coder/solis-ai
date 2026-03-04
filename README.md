@@ -314,4 +314,5 @@ Made with ❤️ by the **Solis Engineering Team**
 
 <br/>
 
-</div>
+</div># solis-ai
+Experimental AI assistant interface built with React, TypeScript and Vite.
